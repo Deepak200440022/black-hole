@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black hole: light traced through curved space</title>
+<meta name="description" content="A Schwarzschild black hole in the browser. Every pixel follows a real light path through curved spacetime. Scroll to fall in.">
+<style>
+body{margin:0;height:700vh;background:#000;color:#e9e4da;font:15px/1.45 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}canvas:active{cursor:grabbing}
+#read{padding:8px 12px;border-radius:4px;background:#0009;position:fixed;left:max(20px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));margin:0;display:grid;grid-template-columns:auto auto;gap:2px 16px;pointer-events:none;text-shadow:0 0 6px #000}
+#read dt{color:#a79f90}#read dd{margin:0;font-variant-numeric:tabular-nums}
+#hint{padding:8px 12px;border-radius:4px;background:#0009;position:fixed;right:20px;bottom:18px;margin:0;color:#a79f90;pointer-events:none;transition:opacity .6s;text-shadow:0 0 6px #000}
+#fail{position:fixed;inset:0;display:grid;place-items:center;margin:0;padding:24px;text-align:center}[hidden]{display:none!important}
+@media (max-width:600px){body{font-size:13px}#hint{bottom:auto;top:16px}}
+</style>
+</head>
+<body>
+<canvas id="view" aria-label="A black hole with a glowing disk of gas. Scroll to fall toward it, drag to look from another side."></canvas>
+<dl id="read"><dt>Distance</dt><dd id="r"></dd><dt>Your clock runs at</dt><dd id="clock"></dd><dt>Gas orbits at</dt><dd id="speed"></dd></dl>
+<p id="hint">Scroll to fall in. Drag to look around.</p>
+<p id="fail" role="alert" hidden>This view needs WebGL 2, which this browser or device does not offer.</p>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
