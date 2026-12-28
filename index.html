@@ -16,9 +16,9 @@ canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:g
 </style>
 </head>
 <body>
-<canvas id="view" aria-label="A black hole with a glowing disk of gas. Scroll to fall toward it, drag to look from another side."></canvas>
-<dl id="read"><dt>Distance</dt><dd id="r"></dd><dt>Your clock runs at</dt><dd id="clock"></dd><dt>Gas orbits at</dt><dd id="speed"></dd></dl>
-<p id="hint">Scroll to fall in. Drag to look around.</p>
+<canvas id="view" aria-label="A black hole with a glowing disk of gas. Scroll to fall toward it, drag to look from another side, click to drop in a star."></canvas>
+<dl id="read"><dt>Distance</dt><dd id="r"></dd><dt>Your clock runs at</dt><dd id="clock"></dd><dt>Gas orbits at</dt><dd id="speed"></dd><dt>Swallowed</dt><dd id="fallen"></dd></dl>
+<p id="hint">Click to drop in a star. Scroll to fall. Drag to look around.</p>
 <p id="fail" role="alert" hidden>This view needs WebGL 2, which this browser or device does not offer.</p>
 <script type="module" src="./main.js"></script>
 </body>
